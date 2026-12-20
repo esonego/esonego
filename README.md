@@ -1,16 +1,32 @@
-## Hi there 👋
+# Eric Sonego
 
-<!--
-**esonego/esonego** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Suporte Junior na **Salutem** | Estudante de Análise e Desenvolvimento de Sistemas.
 
-Here are some ideas to get you started:
+Interessado em desenvolvimento backend, APIs REST e arquitetura de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,docker,git,github,postman" />
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=esonego&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=esonego&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+## Contact
+
+<p align="left">
+  <a href="https://linkedin.com/in/ericsonego">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+## Contribuições
+
+<p align="center">
+  <img src="https://github.com/esonego/esonego/blob/output/github-contribution-grid-snake.svg" />
+</p>

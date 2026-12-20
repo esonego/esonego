@@ -1,8 +1,8 @@
 # Eric Sonego
 
-Analista de Suporte Junior na **Salutem** | Estudante de Análise e Desenvolvimento de Sistemas.
+Analista de Suporte Junior na **Salutem** 🧑🏼‍💻
 
-Interessado em desenvolvimento backend, APIs REST e arquitetura de software.
+Aprofundando conhecimentos em desenvolvimento de software e arquitetura de aplicações.
 
 ## Tech Stack
 

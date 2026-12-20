@@ -28,5 +28,18 @@ Interessado em desenvolvimento backend, APIs REST e arquitetura de software.
 ## Contribuições
 
 <p align="center">
-  <img src="https://github.com/esonego/esonego/blob/output/github-contribution-grid-snake.svg" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/esonego/esonego/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/esonego/esonego/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/esonego/esonego/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
 </p>

@@ -17,7 +17,7 @@ Interessado em desenvolvimento backend, APIs REST e arquitetura de software.
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=esonego&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
-## Contact
+## Contato
 
 <p align="left">
   <a href="https://linkedin.com/in/ericsonego">

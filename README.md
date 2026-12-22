@@ -6,8 +6,18 @@ Aprofundando conhecimentos em desenvolvimento de software e arquitetura de aplic
 
 ## Tech Stack
 
+Backend
+
+<p align="left"><img src="https://skillicons.dev/icons?i=java,spring,python,postgres,docker" /> </p>
+
+Frontend
+
+<p align="left"><img src="https://skillicons.dev/icons?i=html,css,angular,typescript" /> </p>
+
+Tools
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,docker,git,github,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman" />
 </p>
 
 ## GitHub Stats

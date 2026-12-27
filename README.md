@@ -20,18 +20,6 @@ Tools
   <img src="https://skillicons.dev/icons?i=git,github,postman" />
 </p>
 
-## Projetos em Destaque
-
-<p align="center">
-  <a href="https://github.com/esonego/sudoku">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api/pin/?username=esonego&repo=sudoku&theme=github_dark&hide_border=true"
-      alt="Sudoku"
-    />
-  </a>
-</p>
-
 ## GitHub Stats
 
 <p align="center">
